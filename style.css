@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapies.com/css2?family=Poppins&display=swap");
+
+*{
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+
+.navbar{
+    width: 100%;
+    height: 100%;
+    background-color: slateblue;
+}
+
+.navbar .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .menu-items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.navbar a.logo {
+    text-decoration: none;
+    color: #fff;
+    font-size:1.4rem;
+}
+
+.navbar .menu-items .nav-item{
+    padding: 8px 10px;
+    background-color: #222;
+    margin-left: 1rem;
+}
+
+.menu-items .nav-item .nav-link{
+    text-decoration: none;
+    color: #fff;
+}
+
+.container .title{
+    text-align: center;
+    color: slateblue;
+    font-size: 1.5rem;
+}
+
+.card {
+    width: 50%;
+    margin: auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 3px 5px 30px 3px rgba(0, 0,0, 0.1);
+}
+
+form .form-group {
+    width: 100%;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group .form-input {
+    padding: 8px 10px;
+    outline: none;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    
+}
+
+.btn {
+    border: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #fff;
+}
+
+.success {background-color: green;}
+.success:hover,
+.success:active {  
+  background-color: #008000c5;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    height: 40vh;
+}
+
+table{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+table,tr,th,td {
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+}
+
+td,th {
+    padding: 8px;
+}
+
+#errors {
+    margin-top: 0.5rem;
+    text-align: center;
+
+}
+
+.info {
+    background-color: teal;
+}
+
+.danger {
+    background-color: red;
+}
+
+@media screen and (max-width:780px) {
+    .card {
+        width: 90%;
+
+    }
+}
